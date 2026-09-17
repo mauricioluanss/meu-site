@@ -1,0 +1,24 @@
+{
+  "name": "mauricio-luan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@fontsource/maple-mono": "^5.3.0",
+    "vue": "^3.5.0",
+    "vuetify": "^4.2.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "vite": "^7.0.0",
+    "vite-plugin-vuetify": "^2.1.3"
+  }
+}
