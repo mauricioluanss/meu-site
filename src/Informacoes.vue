@@ -42,6 +42,7 @@
           <ul class="contact-list">
             <li><a href="mailto:mauricioluan2023@gmail.com">mauricioluan2023@gmail.com</a></li>
             <li><a href="https://github.com/mauricioluanss" target="_blank" rel="noopener noreferrer">GitHub · mauricioluanss ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/mauricioluans/" target="_blank" rel="noopener noreferrer">LinkedIn · mauricioluans ↗</a></li>
           </ul>
         </v-sheet>
       </v-tabs-window-item>
