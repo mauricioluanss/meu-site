@@ -26,7 +26,7 @@ describe('Portfolio', () => {
     await flushPromises()
     const links = wrapper.findAll('article a')
     expect(links).toHaveLength(4)
-    for (const slug of ['meu-site', 'integracao-clisitef-c', 'gerador-fichas-3.0', 'extratos-sellers-public']) {
+    for (const slug of ['meu-site', 'integracao-clisitef-c', 'gerador-fichas-3.0', 'extratos-parceiros']) {
       expect(links.some(a => a.attributes('href') === `https://github.com/mauricioluanss/${slug}`)).toBe(true)
     }
     expect(links.every(a => a.attributes('rel').includes('noopener'))).toBe(true)
