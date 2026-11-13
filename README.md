@@ -1,4 +1,4 @@
-# Portfólio — Mauricio Luan
+﻿# Portfólio — Mauricio Luan
 
 Portfólio pessoal com Vue 3, Vuetify e Vite. Apresenta minha atuação em desenvolvimento, quatro projetos públicos e contatos.
 
@@ -38,6 +38,7 @@ Falhas interrompem o job e deixam a execução com status de erro. Os testes em 
 
 Os arquivos de `infra/` usam Terraform e o provider `integrations/github` para provisionar a hospedagem GitHub Pages no repositório existente. Não criam servidor, banco de dados ou recursos AWS. O GitHub fornece HTTPS e hospedagem dos arquivos estáticos; um runner Ubuntu temporário executa a CI. O site não requer backend nem variáveis secretas em tempo de execução.
 
-O custo desta configuração em repositório público usa os recursos gratuitos do GitHub, sujeito às cotas da plataforma. A publicação é manual em [Publicar portfolio](https://github.com/mauricioluanss/meu-site/actions/workflows/publish.yml), após testes e build. CD automático e containers ficam para a fase 2.
+O custo desta configuração em repositório público usa os recursos gratuitos do GitHub, sujeito às cotas da plataforma. A publicação é manual em [Publicar portfolio](https://github.com/mauricioluanss/meu-site/actions/workflows/deploy.yml), após testes e build. CD automático e containers ficam para a fase 2.
 
 Veja [infra/README.md](infra/README.md) para reproduzir o provisionamento.
+
