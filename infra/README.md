@@ -27,6 +27,6 @@ terraform plan
 
 Não versione tokens, planos ou `terraform.tfstate`. O estado local deve ser preservado para operações futuras. Para usar outra conta/repositório, informe `-var="github_owner=CONTA" -var="repository_name=REPOSITORIO"` nos comandos de plano/importação.
 
-Após o provisionamento, execute manualmente o workflow `Publicar portfolio` na aba Actions. O Terraform configura o serviço; o workflow envia o build para a hospedagem. `terraform destroy` desabilita Pages e retira o site do ar, sem excluir o repositório.
+Após o provisionamento, um push para `main` inicia o workflow `CI e CD`, que valida e publica o build automaticamente. Também é possível executá-lo manualmente na aba Actions. O Terraform configura o serviço; o workflow envia o build para a hospedagem. `terraform destroy` desabilita Pages e retira o site do ar, sem excluir o repositório.
 
 Referências: [provider GitHub](https://registry.terraform.io/providers/integrations/github/latest/docs), [recurso Pages](https://registry.terraform.io/providers/integrations/github/latest/docs/resources/repository_pages), [workflows do Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).

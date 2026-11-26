@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="730" viewBox="0 0 1600 730">
+<rect width="1600" height="730" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8798A5"/></marker></defs>
+<line x1="630" y1="85.50000000000001" x2="418.50000000000006" y2="135.0" stroke="#8798A5" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="990" y1="85.50000000000001" x2="1188.0" y2="135.0" stroke="#8798A5" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="418.50000000000006" y1="211.50000000000006" x2="418.50000000000006" y2="261.00000000000006" stroke="#8798A5" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="418.50000000000006" y1="337.5" x2="418.50000000000006" y2="387.0" stroke="#8798A5" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="737.9999999999999" y1="415.8" x2="900" y2="396.00000000000006" stroke="#8798A5" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1188.0" y1="238.50000000000003" x2="1188.0" y2="351.00000000000006" stroke="#8798A5" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1188.0" y1="441.00000000000006" x2="1188.0" y2="490.5" stroke="#8798A5" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="540" y="27.000000000000025" width="540" height="58.5" rx="9" fill="#16334D"/>
+<text x="810.0" y="63.25000000000003" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Push em main / pull request</text>
+<rect x="99.00000000000001" y="135.0" width="639.0" height="76.5" rx="9" fill="#145C88"/>
+<text x="418.50000000000006" y="180.25" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Aplicação: npm ci → npm test → npm run build</text>
+<rect x="900" y="135.0" width="576.0" height="103.49999999999999" rx="9" fill="#145C88"/>
+<text x="1188.0" y="182.75" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Em paralelo: Terraform</text>
+<text x="1188.0" y="204.75" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">fmt → init → validate</text>
+<rect x="99.00000000000001" y="261.00000000000006" width="639.0" height="76.5" rx="9" fill="#145C88"/>
+<text x="418.50000000000006" y="295.25000000000006" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Dockerfile → Docker Compose</text>
+<text x="418.50000000000006" y="317.25000000000006" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Iniciar container e conferir a página via HTTP</text>
+<rect x="99.00000000000001" y="387.0" width="639.0" height="58.5" rx="9" fill="#145C88"/>
+<text x="418.50000000000006" y="423.25" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Enviar build dist/ como artefato</text>
+<rect x="900" y="351.00000000000006" width="576.0" height="90.0" rx="9" fill="#1D684D"/>
+<text x="1188.0" y="403.00000000000006" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Ambos os jobs aprovados e branch main?</text>
+<rect x="900" y="490.5" width="576.0" height="85.5" rx="9" fill="#1D684D"/>
+<text x="1188.0" y="529.25" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">CD: publicar no GitHub Pages</text>
+<text x="1188.0" y="551.25" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Portfólio atualizado na mesma URL</text>
+<rect x="99.00000000000001" y="513.0" width="639.0" height="99.00000000000001" rx="9" fill="#75552F"/>
+<text x="418.50000000000006" y="547.5" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">PR: validar sem publicar.</text>
+<text x="418.50000000000006" y="569.5" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Falha na validação: impedir deploy</text>
+<text x="418.50000000000006" y="591.5" fill="white" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">e manter o site na versão anterior.</text>
+<text x="99" y="718" font-family="Arial,sans-serif" font-size="18" fill="#34495E">Docker/Compose demonstra a execução no runner. GitHub Pages hospeda o build estático.</text></svg>
